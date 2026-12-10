@@ -57,8 +57,8 @@
 
 <div align="center">
 
-<a href="https://github.com/DevopsNimbus/devops_assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-1.svg"><img src="./cards/project-1-light.svg" alt="devops_assignment" width="412"></picture></a>
-<a href="https://github.com/DevopsNimbus/DevopsNimbus"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-2.svg"><img src="./cards/project-2-light.svg" alt="DevopsNimbus" width="412"></picture></a>
+<a href="https://github.com/DevopsNimbus/DevopsNimbus"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-1.svg"><img src="./cards/project-1-light.svg" alt="DevopsNimbus" width="412"></picture></a>
+<a href="https://github.com/DevopsNimbus/devops_assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-2.svg"><img src="./cards/project-2-light.svg" alt="devops_assignment" width="412"></picture></a>
 <a href="https://github.com/DevopsNimbus/KOMORA_V8"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-3.svg"><img src="./cards/project-3-light.svg" alt="KOMORA_V8" width="412"></picture></a>
 
 </div>
